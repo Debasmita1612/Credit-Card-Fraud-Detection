@@ -20,7 +20,7 @@ A machine learning project for detecting fraudulent credit card transactions usi
 
 ## Repository Contents
 
-This is a flat upload-friendly version with no subfolders, so it is easier to upload through the GitHub website.
+
 
 ```text
 credit-card-fraud-detection/
