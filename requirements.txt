@@ -1,0 +1,15 @@
+# Core ML dependencies
+numpy
+pandas
+scikit-learn
+xgboost
+imbalanced-learn
+shap
+matplotlib
+seaborn
+joblib
+
+# API dependencies
+fastapi
+uvicorn[standard]
+pydantic
